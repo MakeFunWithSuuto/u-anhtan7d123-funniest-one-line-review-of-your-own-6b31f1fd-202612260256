@@ -1,0 +1,11 @@
+{
+  "competition": "u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd",
+  "title": "2/5 for My 2026: August Cardio Peak ($412 Electric Bill)",
+  "entrypoint": "main.py",
+  "entry_txt": "2/5 for my 2026: thin plot, though the fitness arc peaks in August when my watch awards me 14 minutes of cardio for staring at a $412 electric bill.",
+  "chars": 148,
+  "bytes": 148,
+  "files": {
+    "main.py": "Writes the 148-character UTF-8 single-sentence 2026 life review to /output/entry.txt (or OUTPUT_DIR/entry.txt) and enforces the 1..200 character gate."
+  }
+}
